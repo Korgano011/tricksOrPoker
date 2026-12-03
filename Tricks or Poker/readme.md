@@ -17,3 +17,7 @@ The player will start with 0 chips. The player's chips are kept in a safe in the
 - Deuces Wild
 There will also be a four person tournament game, using the same poker games, except in the tournament games nothing is wild. Tournaments can only be played when the player has 0 chips. The prizes are: 1st place 2,500 chips, 2nd place 1,000 chips, 3rd place 500 chips, consolation prize 200 chips. When the player is eliminated, a sexy lady appears to deliver the prize: a girl with emerald colored hair and a diamond for first, pink hair for second, amber hair for third, and white hair for the consolation prize.
 Use the same trick taking games used in princess of poker.  The player will have their choice of avatar, and the computer players will have their own names and avatars. There will also be a shop for table enhancements. This will cost the plahyer a certain number of chips.
+
+Privacy and support page urls:
+- https://korgano011.github.io/gameRoom/privacy.html
+- https://korgano011.github.io/gameRoom/support.html

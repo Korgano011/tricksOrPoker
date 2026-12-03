@@ -31,7 +31,7 @@
       "name": "Products",
       "children": [
         { "path": "<PRODUCTS>/Tricks or Poker.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
-        { "path": "<PRODUCTS>/Tricks or Poker Demo.app", "id": "2141C09330C05B1B001502F0", "type": "wrapper.application", "index": false, "target-membership": [ { "build-phase": "Tricks or Poker/copy/Embed App Clips", "header-preservation": "remove-on-copy" } ] },
+        { "path": "<PRODUCTS>/Tricks or Poker Demo.app", "id": "2141C09330C05B1B001502F0", "type": "wrapper.application", "index": false, "target-membership": [ { "build-phase": "Tricks or Poker/copy/Embed App Clips", "header-preservation": "remove-on-copy", "platforms": [ "ios" ] } ] },
       ],
     },
   ],
@@ -42,7 +42,7 @@
       "product": "Products/Tricks or Poker.app",
       "product-type": "application",
       "dependencies": [
-        "Tricks or Poker Demo",
+        { "target": "Tricks or Poker Demo", "platforms": [ "ios" ] },
       ],
       "build-phases": [
         "compile-sources",
